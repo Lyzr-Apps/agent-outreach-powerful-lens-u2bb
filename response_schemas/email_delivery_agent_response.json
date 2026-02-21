@@ -1,0 +1,30 @@
+{
+  "agent_name": "Email Delivery Agent",
+  "agent_id": "699965f2730bbd74d53e8ba4",
+  "description": "Sends the approved email draft via Gmail at the scheduled time and creates a follow-up reminder event on Google Calendar",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "email_sent": "string",
+    "message_id": "string",
+    "sent_timestamp": "string",
+    "recipient_email": "string",
+    "subject_line": "string",
+    "calendar_events_created": "string",
+    "follow_up_dates": "string",
+    "status": "string",
+    "error_details": "string"
+  },
+  "example_response": {
+    "email_sent": "sample string",
+    "message_id": "sample string",
+    "sent_timestamp": "sample string",
+    "recipient_email": "sample string",
+    "subject_line": "sample string",
+    "calendar_events_created": "sample string",
+    "follow_up_dates": "sample string",
+    "status": "sample string",
+    "error_details": "sample string"
+  }
+}

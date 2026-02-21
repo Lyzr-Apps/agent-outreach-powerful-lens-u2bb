@@ -1,0 +1,30 @@
+{
+  "agent_name": "Engagement Tracker Agent",
+  "agent_id": "699965f3730bbd74d53e8ba6",
+  "description": "Fetches sent email threads from Gmail, checks for replies/engagement, and compiles performance metrics for the dashboard",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "total_emails_sent": "string",
+    "total_replies": "string",
+    "response_rate": "string",
+    "pending_follow_ups": "string",
+    "no_response_count": "string",
+    "email_statuses": "string",
+    "recent_replies": "string",
+    "metrics_summary": "string",
+    "last_updated": "string"
+  },
+  "example_response": {
+    "total_emails_sent": "sample string",
+    "total_replies": "sample string",
+    "response_rate": "sample string",
+    "pending_follow_ups": "sample string",
+    "no_response_count": "sample string",
+    "email_statuses": "sample string",
+    "recent_replies": "sample string",
+    "metrics_summary": "sample string",
+    "last_updated": "sample string"
+  }
+}

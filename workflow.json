@@ -1,0 +1,72 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Lead Details Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "outreach_coordinator",
+      "type": "Agent",
+      "label": "Outreach Coordinator (Manager)",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "lead_research_agent",
+      "type": "Agent",
+      "label": "Lead Context Research Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "email_draft_agent",
+      "type": "Agent",
+      "label": "Email Draft Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "email_delivery_agent",
+      "type": "Agent",
+      "label": "Email Delivery Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "engagement_tracker_agent",
+      "type": "Agent",
+      "label": "Engagement Tracker Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "outreach_coordinator"
+    },
+    {
+      "source": "outreach_coordinator",
+      "target": "lead_research_agent"
+    },
+    {
+      "source": "outreach_coordinator",
+      "target": "email_draft_agent"
+    },
+    {
+      "source": "outreach_coordinator",
+      "target": "email_delivery_agent"
+    },
+    {
+      "source": "email_delivery_agent",
+      "target": "engagement_tracker_agent"
+    },
+    {
+      "source": "engagement_tracker_agent",
+      "target": "output_node"
+    }
+  ]
+}

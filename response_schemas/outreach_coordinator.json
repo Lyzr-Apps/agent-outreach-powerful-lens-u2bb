@@ -1,0 +1,28 @@
+{
+  "agent_name": "Outreach Coordinator",
+  "agent_id": "699965b31b86f70befdb2471",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "company_overview": "string",
+    "recent_news": "string",
+    "lead_background": "string",
+    "industry_trends": "string",
+    "pain_points": "string",
+    "personalization_angles": "string",
+    "research_summary": "string",
+    "subject_line": "string",
+    "email_body": "string",
+    "follow_up_1_subject": "string",
+    "follow_up_1_body": "string",
+    "follow_up_1_days": "string",
+    "follow_up_2_subject": "string",
+    "follow_up_2_body": "string",
+    "follow_up_2_days": "string",
+    "follow_up_3_subject": "string",
+    "follow_up_3_body": "string",
+    "follow_up_3_days": "string",
+    "tone_notes": "string"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "agents": {
+    "lead_context_research_agent": {
+      "agent_id": "6999659d1b86f70befdb246a",
+      "type": "sub-agent"
+    },
+    "email_draft_agent": {
+      "agent_id": "6999659e730bbd74d53e8b8f",
+      "type": "sub-agent"
+    },
+    "outreach_coordinator": {
+      "agent_id": "699965b31b86f70befdb2471",
+      "type": "manager",
+      "managed_agents": [
+        "6999659d1b86f70befdb246a",
+        "6999659e730bbd74d53e8b8f"
+      ]
+    },
+    "email_delivery_agent": {
+      "agent_id": "699965f2730bbd74d53e8ba4",
+      "type": "independent"
+    },
+    "engagement_tracker_agent": {
+      "agent_id": "699965f3730bbd74d53e8ba6",
+      "type": "independent",
+      "scheduled": true,
+      "schedule_id": "699965f9399dfadeac37e309",
+      "cron": "0 8 * * *",
+      "timezone": "America/New_York"
+    }
+  }
+}

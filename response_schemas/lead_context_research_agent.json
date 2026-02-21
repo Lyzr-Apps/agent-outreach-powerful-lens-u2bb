@@ -1,0 +1,16 @@
+{
+  "agent_name": "Lead Context Research Agent",
+  "agent_id": "6999659d1b86f70befdb246a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "company_overview": "string",
+    "recent_news": "string",
+    "lead_background": "string",
+    "industry_trends": "string",
+    "pain_points": "string",
+    "personalization_angles": "string",
+    "research_summary": "string"
+  }
+}
